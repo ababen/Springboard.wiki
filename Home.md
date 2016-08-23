@@ -2,4 +2,7 @@ Welcome to the Springboard wiki!
 
 Important Links:
 http://r-pkgs.had.co.nz/git.html <br />
-https://www.rstudio.com/wp-content/uploads/2015/02/data-wrangling-cheatsheet.pdf
+https://www.rstudio.com/wp-content/uploads/2015/02/data-wrangling-cheatsheet.pdf <br />
+http://www.statmethods.net/ <br />
+http://adv-r.had.co.nz/Style.html <br />
+http://rseek.org/ <br />
