@@ -29,7 +29,7 @@ names(poker_vector) 	<-   	days_vector
 names(roulette_vector) 	<-	days_vector<br />
 
 # Typical Aesthetics
-![](http://screencast.com/t/IijpTMgDo)
+![](http://content.screencast.com/users/alexbaben/folders/Jing/media/91632480-7bb8-49d0-9af6-036145b32215/2016-09-02_1539.png)
 
 # ggplot Explained:
 
