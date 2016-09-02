@@ -28,6 +28,9 @@ names(poker_vector) 	<-   	days_vector
 <br />
 names(roulette_vector) 	<-	days_vector<br />
 
+# Typical Aesthetics
+![](http://screencast.com/t/IijpTMgDo)
+
 # ggplot Explained:
 
     ggplot(data = <default data set>, 
